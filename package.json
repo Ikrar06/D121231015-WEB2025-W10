@@ -1,0 +1,11 @@
+{
+  "name": "task-manager-cli",
+  "version": "1.0.0",
+  "description": "Simple CLI task manager with async/await",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cli", "task-manager", "nodejs", "async"],
+  "author": "Ikrar"
+}
